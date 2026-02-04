@@ -20,6 +20,24 @@ You can start editing the page by modifying `app/page.tsx`. The page auto-update
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+## Figma から画像をダウンロードする
+
+デザインの写真を Figma から取得するには:
+
+1. [Figma API のアクセストークン](https://www.figma.com/developers/api#access-tokens) を発行する（Figma の設定 → Account → Personal access tokens）。
+2. 以下を実行する:
+
+```bash
+FIGMA_ACCESS_TOKEN=あなたのトークン node scripts/download-figma-images.mjs
+```
+
+3. `public/images` に保存された画像のうち、商品・カテゴリ用は次のファイル名にリネームするとそのまま表示されます:
+   - 新着: `skull-cap.jpg`, `technical-gloves.jpg`, `snood.jpg`, `training-tee.jpg`
+   - カテゴリ: `cat-tees.jpg`, `cat-hoodies.jpg`, `cat-jackets.jpg`, `cat-tanks.jpg`, `cat-accessories.jpg`, `cat-joggers.jpg`, `cat-shorts.jpg`, `cat-bundles.jpg`
+   - ヒーロー: `behind-the-brand.jpg`, `training-programs.jpg`
+
+画像がない場合はプレースホルダーが表示されます。
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:
